@@ -1,0 +1,7 @@
+{
+  "name": "Industrial Capture Pro",
+  "description": "An automated OCR image management system for industrial environments with role-based access and offline sync capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
